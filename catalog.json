@@ -160,8 +160,25 @@
       "url": "https://github.com/MAXAWER/mthread-store/releases/download/kz.mthread.neuralpaintpro/kz.mthread.neuralpaintpro-1.apk",
       "versionCode": 1,
       "versionName": "0.1"
+    },
+    {
+      "category": "Связь",
+      "changelog": "Первая версия в MThread Store",
+      "description": "Мессенджер без серверов и без интернета. Телефоны соединяются напрямую — Bluetooth, Wi-Fi Direct, общая локальная сеть — и пересылают сообщения друг через друга.\n\n— Группа = общий ключ: приглашение QR-кодом при встрече.\n— Каждый телефон — ретранслятор: сообщение доходит через цепочку соседей.\n— Хранение с пересылкой: доходит и до того, кто позже окажется рядом.\n— Шифрование AES-256-CCM, защита от повторов, храповик ключей.\n— Совместим с Windows-версией.\n",
+      "encrypted": false,
+      "icon": "media/kz.mthread.fieldmessenger/1e9ed275571ead57.png",
+      "id": "kz.mthread.fieldmessenger",
+      "name": "Полевой мессенджер",
+      "screenshots": [],
+      "sha256": "a6d753f8f549c4d256a4a95b79bcd046ed39d3da23bfa6e48c5ec5537d7924f3",
+      "short": "Сообщения без интернета и серверов",
+      "size": 1704190,
+      "updated": "2026-12-04T05:03:25Z",
+      "url": "https://github.com/MAXAWER/mthread-store/releases/download/kz.mthread.fieldmessenger/kz.mthread.fieldmessenger-1.apk",
+      "versionCode": 1,
+      "versionName": "1.0.0"
     }
   ],
   "schema": 1,
-  "updated": "2026-11-25T13:12:06Z"
+  "updated": "2026-12-04T05:03:25Z"
 }
